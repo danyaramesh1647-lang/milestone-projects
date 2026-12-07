@@ -1,63 +1,133 @@
-# SheBuilds – Milestone 1: Income & Expense Tracker 💰
+# SheBuilds – Milestone Projects 🚀
 
-## 📌 About the Project
+A collection of web development projects built as part of the SheBuilds program, focusing on practical implementation of frontend technologies, responsive design, application functionality and user experience.
 
-This project is **Milestone 1** of the SheBuilds program.
+## 🌐 Live Projects
 
-It is a responsive, browser-based Income & Expense Tracker developed using HTML5, CSS3 and JavaScript. It helps users manage personal finances by recording income, tracking expenses and monitoring their balance.
+| Milestone | Project | Live Demo |
+|---|---|---|
+| 01 | Income & Expense Tracker 💰 | [View Live](https://danyaramesh1647-lang.github.io/milestone-projects/milestone%20project%201/) |
+| 02 | maison. – E-commerce Storefront 🛍️ | [View Live](https://maison-storefront-six.vercel.app/) |
 
-## 🌐 Live Demo
+## 📌 Project Overview
 
-[View Live Project](https://danyaramesh1647-lang.github.io/milestone-projects/milestone%20project%201/)
+### Milestone 1 – Income & Expense Tracker
 
-## ✨ Features
+A responsive browser-based application developed using HTML5, CSS3 and JavaScript to manage personal finances.
 
+**Features**
 - Add income and expense transactions.
 - Categorize transactions.
 - View total income, expenses and balance.
 - Delete transactions.
-- Filter transactions by All, Income and Expenses.
+- Filter by All, Income and Expenses.
 - Form validation.
-- Save transactions using Local Storage.
-- Responsive design for desktop and mobile devices.
+- Persistent data using Local Storage.
+- Responsive desktop and mobile interface.
 
-## 🛠️ Technologies Used
+### Milestone 2 – maison. E-commerce Storefront
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- Browser Local Storage
+A responsive e-commerce application developed using React, featuring dynamic product browsing and shopping cart functionality.
 
-## 📂 Project Structure
+**Features**
+- Fetch products using Fake Store API.
+- Product listing and individual detail pages.
+- Real-time search.
+- Category filtering.
+- Price sorting.
+- Add products to shopping bag.
+- Increase, decrease and remove cart items.
+- Automatic subtotal and total calculation.
+- Live cart count.
+- Cart persistence using Local Storage.
+- Loading, error and empty states.
+- Custom 404 page.
+- Responsive interface.
+
+## 🛠️ Technologies & Tools
+
+| Technology | Application |
+|---|---|
+| HTML5 | Structure |
+| CSS3 | Styling and responsive design |
+| JavaScript (ES6+) | Application logic |
+| React | Component-based development |
+| React Router DOM | Navigation |
+| Vite | Development and build tool |
+| Fake Store API | Product data |
+| Local Storage | Data persistence |
+| Git & GitHub | Version control |
+| GitHub Pages | Milestone 1 deployment |
+| Vercel | Milestone 2 deployment |
+
+## 📂 Repository Structure
 
 ```text
 milestone-projects/
 │
-└── milestone project 1/
-    ├── index.html
-    ├── style.css
-    └── script.js
+├── milestone project 1/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── milestone project 2/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── context/
+│   │   └── pages/
+│   ├── package.json
+│   └── vite.config.js
+│
+├── .gitignore
+└── README.md
 ```
 
-## 🚀 How to Run Locally
+## 🚀 Running the Projects Locally
 
-1. Clone this repository.
+### Milestone 1
+
+1. Clone the repository.
 2. Open the `milestone project 1` folder.
 3. Open `index.html` in your browser.
 
-## 💾 Data Storage
+### Milestone 2
 
-The application uses browser Local Storage to preserve transaction data even after refreshing the page.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/danyaramesh1647-lang/milestone-projects.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd "milestone-projects/milestone project 2"
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
 
 ## 🤖 AI Assistance
 
-AI tools were used for learning, debugging and improving the application. The code was reviewed and tested during development.
+AI tools were used for learning, understanding concepts, debugging, exploring implementation approaches and improving code structure and UI design. The projects were reviewed and tested during development.
 
-## 👩‍💻 Author
+## 👩‍💻 Developer
 
 **Danya Ramesh**
 
-GitHub: [danyaramesh1647-lang](https://github.com/danyaramesh1647-lang)
+GitHub: [@danyaramesh1647-lang](https://github.com/danyaramesh1647-lang)
 
 ---
 
+*Built with curiosity, creativity and continuous learning. ✨*
